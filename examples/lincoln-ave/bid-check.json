@@ -1,0 +1,1638 @@
+{
+ "plans": "plans-vs-bid/test-drawings/utility/lincoln-plans.pdf",
+ "bid": "plans-vs-bid/test-drawings/utility/lincoln-bidtab.pdf",
+ "coverage": {
+  "lines": 51,
+  "drawings": 38,
+  "spec": 13,
+  "unchecked": 0
+ },
+ "coverage_line": "checked 38 of 51 bid lines against the drawings, 13 more against the spec only (lump sums, hours)",
+ "bid_items": [
+  {
+   "item": "1",
+   "desc": "DEMO LANDSCAPE",
+   "qty": 270.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "2",
+   "desc": "REMOVE ASPHALT",
+   "qty": 14000.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "2a",
+   "desc": "ROADWAY EXCAVATION",
+   "qty": 400.0,
+   "unit": "CY",
+   "class": "other"
+  },
+  {
+   "item": "3",
+   "desc": "R&R C&G",
+   "qty": 100.0,
+   "unit": "LF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "4",
+   "desc": "REMOVE C&G",
+   "qty": 60.0,
+   "unit": "LF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "5",
+   "desc": "SALVAGE FIRE HYDRANT",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "6",
+   "desc": "RELOCATE WATER METER",
+   "qty": 10.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "7",
+   "desc": "DEMO CONCRETE FLATWORK",
+   "qty": 70.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "8",
+   "desc": "REMOVE CONCRETE APRON",
+   "qty": 760.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "9",
+   "desc": "SALVAGE PAVERS",
+   "qty": 100.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "10",
+   "desc": "REMOVE/REPLACE CONCRETE FLATWORK",
+   "qty": 500.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "11",
+   "desc": "DEMO SSMH",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "12",
+   "desc": "REMOVE RR TRACK/CONCRETE",
+   "qty": 720.0,
+   "unit": "LF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "20",
+   "desc": "12\" BUTTERFLY VALVE",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "21",
+   "desc": "8\" GATE VALVE",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "22",
+   "desc": "6\" GATE VALVE",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "28",
+   "desc": "12\" COUPLER",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "29",
+   "desc": "8\" COUPLER",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "30",
+   "desc": "Connect Meter & Service Line",
+   "qty": 8.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "32",
+   "desc": "4\" FIRELINE REINSTATEMENT",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "33",
+   "desc": "6\" FIRELINE REINSTATEMENT",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "34",
+   "desc": "8\" FIRELINE REINSTATEMENT",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "35",
+   "desc": "OGDEN SDT FIRE HYDRANT ASSEMBLY",
+   "qty": 3.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "37",
+   "desc": "12\" DUCTILE IRON CLASS 350 PIPE",
+   "qty": 660.0,
+   "unit": "LF",
+   "class": "utility-checked"
+  },
+  {
+   "item": "41",
+   "desc": "5' SSMH",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "42",
+   "desc": "4' SSMH",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "43",
+   "desc": "10\" SDR 35",
+   "qty": 381.0,
+   "unit": "LF",
+   "class": "utility-checked"
+  },
+  {
+   "item": "44",
+   "desc": "8\"SDR 35",
+   "qty": 100.0,
+   "unit": "LF",
+   "class": "utility-checked"
+  },
+  {
+   "item": "45",
+   "desc": "6\" SDR 35",
+   "qty": 127.0,
+   "unit": "LF",
+   "class": "utility-checked"
+  },
+  {
+   "item": "46",
+   "desc": "ROAD RATED CLEANOUT",
+   "qty": 3.0,
+   "unit": "EA",
+   "class": "structure"
+  },
+  {
+   "item": "47",
+   "desc": "RA SEWER MAIN AND LATERALS (PRE & POST CONSTRUC",
+   "qty": 1.0,
+   "unit": "LS",
+   "class": "other"
+  },
+  {
+   "item": "50",
+   "desc": "4\" HMA/12\" UTBC",
+   "qty": 330.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "51",
+   "desc": "RAISE & COLLAR SSMH",
+   "qty": 1.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "52",
+   "desc": "6\" CONCRETE SIDEWALK",
+   "qty": 410.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "53",
+   "desc": "PAVER RESTORATION",
+   "qty": 100.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "54",
+   "desc": "3\" HMA/8\" UTBC",
+   "qty": 14000.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "55",
+   "desc": "3\" \"WARPED\" HMA",
+   "qty": 1070.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "56",
+   "desc": "RAISE SS CLEANOUT",
+   "qty": 3.0,
+   "unit": "EA",
+   "class": "utility-checked"
+  },
+  {
+   "item": "57",
+   "desc": "TOPSOIL TO GRADE",
+   "qty": 310.0,
+   "unit": "SF",
+   "class": "surface-checked"
+  },
+  {
+   "item": "60",
+   "desc": "APWA SPEC ROADBASE (1\" MINUS)",
+   "qty": 1000.0,
+   "unit": "CY",
+   "class": "tonnage-checked"
+  },
+  {
+   "item": "102",
+   "desc": "R/R CONCRETE SIDEWALK",
+   "qty": 20.0,
+   "unit": "SF",
+   "class": "other"
+  },
+  {
+   "item": "103",
+   "desc": "R/R HMA",
+   "qty": 20.0,
+   "unit": "SF",
+   "class": "other"
+  },
+  {
+   "item": "104",
+   "desc": "PROOF AND MANDREL EXISTING 3 INCH CONDUIT",
+   "qty": 1450.0,
+   "unit": "LF",
+   "class": "other"
+  },
+  {
+   "item": "105",
+   "desc": "REMOVE EXISTING MULTIMODE FIBER-OPTIC CABLE",
+   "qty": 1.0,
+   "unit": "LS",
+   "class": "removal"
+  },
+  {
+   "item": "106",
+   "desc": "INSTALL SINGLE MODE NON-ARMORED FIBER OPTIC CABLE - 12 STRAND COUNT",
+   "qty": 3850.0,
+   "unit": "LF",
+   "class": "other"
+  },
+  {
+   "item": "107",
+   "desc": "INSTALL 14 AWG LOCATE WIRE",
+   "qty": 3850.0,
+   "unit": "LF",
+   "class": "other"
+  },
+  {
+   "item": "108",
+   "desc": "6 STRAND SMFO FIBER DISTRIBUTION UNIT (GATOR PATCH) - UP TO 250 FEET",
+   "qty": 4.0,
+   "unit": "EA",
+   "class": "other"
+  },
+  {
+   "item": "109",
+   "desc": "INSTALL SPLICE ENCLOSURE AND TERMINATION (UP TO 48 SPLICE ENCLOSURE)",
+   "qty": 4.0,
+   "unit": "EA",
+   "class": "other"
+  },
+  {
+   "item": "110",
+   "desc": "RE-ENTER EXISTING SPLICE CASE",
+   "qty": 2.0,
+   "unit": "EA",
+   "class": "other"
+  },
+  {
+   "item": "111",
+   "desc": "FUSION SPLICES",
+   "qty": 20.0,
+   "unit": "EA",
+   "class": "other"
+  },
+  {
+   "item": "112",
+   "desc": "FIBER OPTIC LIGHT SOURCE/POWER METER TEST AND OTDR TRACE",
+   "qty": 4.0,
+   "unit": "EA",
+   "class": "other"
+  }
+ ],
+ "rows": [
+  {
+   "kind": "surface",
+   "what": "PAVER RESTORATION",
+   "items": [
+    {
+     "item": "53",
+     "desc": "PAVER RESTORATION",
+     "qty": 100.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 100.0,
+   "plan": 74.0,
+   "unit": "SF",
+   "status": "DIFFERENT",
+   "severity": "HIGH",
+   "why": "plans 74 SF from quantity tags on keyed note \"Paver Restoration\" (30 SF + 20 SF + 14 SF + 10 SF) vs bid 100 SF",
+   "evidence": [
+    "note 53 - Paver Restoration",
+    "note 53 - Paver Restoration",
+    "note 53 - Paver Restoration",
+    "note 53 - Paver Restoration"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "4' SSMH",
+   "items": [
+    {
+     "item": "42",
+     "desc": "4' SSMH",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "DIFFERENT",
+   "severity": "HIGH",
+   "why": "plans 2.0 (2 from keyed note \"4' SSMH\") vs bid 1; open the crops: a bubble drawn as linework or hidden under other text is not counted",
+   "evidence": [
+    "note 42 - 4' SSMH",
+    "note 42 - 4' SSMH"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "8\" FIRELINE REINSTATEMENT",
+   "items": [
+    {
+     "item": "34",
+     "desc": "8\" FIRELINE REINSTATEMENT",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 4.0,
+   "unit": "EA",
+   "status": "DIFFERENT",
+   "severity": "HIGH",
+   "why": "plans 4.0 (4 from keyed note \"8\" Fireline Reinstatement\") vs bid 1; open the crops: a bubble drawn as linework or hidden under other text is not counted",
+   "evidence": [
+    "note 34 - 8\" Fireline Reinstatement",
+    "note 34 - 8\" Fireline Reinstatement",
+    "note 34 - 8\" Fireline Reinstatement",
+    "note 34 - 8\" Fireline Reinstatement"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "Connect Meter & Service Line",
+   "items": [
+    {
+     "item": "30",
+     "desc": "Connect Meter & Service Line",
+     "qty": 8.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 8.0,
+   "plan": 9,
+   "unit": "EA",
+   "status": "DIFFERENT",
+   "severity": "HIGH",
+   "why": "plans 9 (9 from keyed note \"Connect Meter & Service Line\") vs bid 8; open the crops: a bubble drawn as linework or hidden under other text is not counted",
+   "evidence": [
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line",
+    "note 30 - Connect Meter & Service Line"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "OGDEN SDT FIRE HYDRANT ASSEMBLY",
+   "items": [
+    {
+     "item": "35",
+     "desc": "OGDEN SDT FIRE HYDRANT ASSEMBLY",
+     "qty": 3.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 3.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "DIFFERENT",
+   "severity": "HIGH",
+   "why": "plans 2.0 (2 from keyed note \"Ogden Std Fire Hydrant Assembly\") vs bid 3; open the crops: a bubble drawn as linework or hidden under other text is not counted",
+   "evidence": [
+    "note 35 - Ogden Std Fire Hydrant Assembly",
+    "note 35 - Ogden Std Fire Hydrant Assembly"
+   ]
+  },
+  {
+   "kind": "plan-only",
+   "what": "plan note: 12\"-8\" Reducer",
+   "items": [],
+   "bid": null,
+   "plan": 1,
+   "unit": "bubbles",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the plans mark this 1 time(s) and no bid line matches it: confirm it is paid under another item, a lump sum, or is incidental - otherwise it is missing from the bid",
+   "evidence": [
+    "note 27 - 12\"-8\" Reducer"
+   ]
+  },
+  {
+   "kind": "plan-only",
+   "what": "plan note: 12\"x6\" Tee",
+   "items": [],
+   "bid": null,
+   "plan": 5,
+   "unit": "bubbles",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the plans mark this 5 time(s) and no bid line matches it: confirm it is paid under another item, a lump sum, or is incidental - otherwise it is missing from the bid",
+   "evidence": [
+    "note 24 - 12\"x6\" Tee",
+    "note 24 - 12\"x6\" Tee",
+    "note 24 - 12\"x6\" Tee",
+    "note 24 - 12\"x6\" Tee",
+    "note 24 - 12\"x6\" Tee"
+   ]
+  },
+  {
+   "kind": "plan-only",
+   "what": "plan note: 12\"x8\" Tee",
+   "items": [],
+   "bid": null,
+   "plan": 2,
+   "unit": "bubbles",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the plans mark this 2 time(s) and no bid line matches it: confirm it is paid under another item, a lump sum, or is incidental - otherwise it is missing from the bid",
+   "evidence": [
+    "note 23 - 12\"x8\" Tee",
+    "note 23 - 12\"x8\" Tee"
+   ]
+  },
+  {
+   "kind": "plan-only",
+   "what": "plan note: 6\"-4\" Reducer",
+   "items": [],
+   "bid": null,
+   "plan": 2,
+   "unit": "bubbles",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the plans mark this 2 time(s) and no bid line matches it: confirm it is paid under another item, a lump sum, or is incidental - otherwise it is missing from the bid",
+   "evidence": [
+    "note 36 - 6\"-4\" Reducer",
+    "note 36 - 6\"-4\" Reducer"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "3\" HMA/8\" UTBC",
+   "items": [
+    {
+     "item": "54",
+     "desc": "3\" HMA/8\" UTBC",
+     "qty": 14000.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 14000.0,
+   "plan": 13490.0,
+   "unit": "SF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 13490 SF from quantity tags on keyed note \"3\" HMA/8\" UTBC\" (13000 SF + 90 SF + 400 SF) vs bid 14000 SF; 13000 SF is printed twice on sheet 6 (the work crosses two views): counted once; measured from 4 shaded area(s): 13,761 SF",
+   "evidence": [
+    "note 54 - 3\" HMA/8\" UTBC",
+    "note 54 - 3\" HMA/8\" UTBC",
+    "note 54 - 3\" HMA/8\" UTBC",
+    "note 54 - 3\" HMA/8\" UTBC"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "DEMO LANDSCAPE",
+   "items": [
+    {
+     "item": "1",
+     "desc": "DEMO LANDSCAPE",
+     "qty": 270.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 270.0,
+   "plan": 283.0,
+   "unit": "SF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 283 SF from quantity tags on keyed note \"Demo Landscape\" (1 EA + 18 SF + 1 EA + 1 EA + 1 EA + 1 EA + 1 EA + 1 EA ...) vs bid 270 SF; tags in another unit not added: 1 EA, 1 EA, 1 EA, 1 EA",
+   "evidence": [
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape",
+    "note 1 - Demo Landscape"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "R&R C&G",
+   "items": [
+    {
+     "item": "3",
+     "desc": "R&R C&G",
+     "qty": 100.0,
+     "unit": "LF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 100.0,
+   "plan": null,
+   "unit": "LF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the plans mark it (2 bubble(s) of keyed note \"R&R C&G\") but print no quantity: measure the hatched area / length on the plan",
+   "evidence": [
+    "note 3 - R&R C&G",
+    "note 3 - R&R C&G"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "REMOVE ASPHALT",
+   "items": [
+    {
+     "item": "2",
+     "desc": "REMOVE ASPHALT",
+     "qty": 14000.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 14000.0,
+   "plan": 13619.0,
+   "unit": "SF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 13619 SF from quantity tags on keyed note \"Remove Asphalt\" (13000 SF + 93 SF + 400 SF + 90 SF + 36 SF) vs bid 14000 SF; 2 bubble(s) of this note carry no quantity: the tagged total is incomplete; 13000 SF is printed twice on sheet 3 (the work crosses two views): counted once",
+   "evidence": [
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt",
+    "note 2 - Remove Asphalt"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "REMOVE C&G",
+   "items": [
+    {
+     "item": "4",
+     "desc": "REMOVE C&G",
+     "qty": 60.0,
+     "unit": "LF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 60.0,
+   "plan": 4.0,
+   "unit": "LF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 4 LF from quantity tags on keyed note \"Remove C&G\" (4 LF) vs bid 60 LF; 6 bubble(s) of this note carry no quantity: the tagged total is incomplete",
+   "evidence": [
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G",
+    "note 4 - Remove C&G"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "REMOVE RR TRACK/CONCRETE",
+   "items": [
+    {
+     "item": "12",
+     "desc": "REMOVE RR TRACK/CONCRETE",
+     "qty": 720.0,
+     "unit": "LF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 720.0,
+   "plan": 1440.0,
+   "unit": "LF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 1440 LF from quantity tags on keyed note \"Remove RR Track/Concrete\" (720 LF + 720 LF) vs bid 720 LF; 720 LF is tagged more than once (the same area in two views?): counted once the total is 720",
+   "evidence": [
+    "note 12 - Remove RR Track/Concrete",
+    "note 12 - Remove RR Track/Concrete"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "REMOVE/REPLACE CONCRETE FLATWORK",
+   "items": [
+    {
+     "item": "10",
+     "desc": "REMOVE/REPLACE CONCRETE FLATWORK",
+     "qty": 500.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 500.0,
+   "plan": 434.0,
+   "unit": "SF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 434 SF from quantity tags on keyed note \"R&R Concrete Flatwork\" (12 SF + 10 LF + 10 LF + 46 SF + 208 SF + 123 SF + 45 SF + 10 LF ...) vs bid 500 SF; 1 bubble(s) of this note carry no quantity: the tagged total is incomplete; tags in another unit not added: 10 LF, 10 LF, 10 LF, 10 LF",
+   "evidence": [
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork",
+    "note 10 - R&R Concrete Flatwork"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "SALVAGE PAVERS",
+   "items": [
+    {
+     "item": "9",
+     "desc": "SALVAGE PAVERS",
+     "qty": 100.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 100.0,
+   "plan": 84.0,
+   "unit": "SF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 84 SF from quantity tags on keyed note \"Salvage Pavers\" (10 SF + 30 SF + 20 SF + 14 SF + 10 SF) vs bid 100 SF; some tags sit almost as close to another note's bubble",
+   "evidence": [
+    "note 9 - Salvage Pavers",
+    "note 9 - Salvage Pavers",
+    "note 9 - Salvage Pavers",
+    "note 9 - Salvage Pavers",
+    "note 9 - Salvage Pavers"
+   ]
+  },
+  {
+   "kind": "tonnage",
+   "what": "APWA SPEC ROADBASE (1\" MINUS)",
+   "items": [
+    {
+     "item": "60",
+     "desc": "APWA SPEC ROADBASE (1\" MINUS)",
+     "qty": 1000.0,
+     "unit": "CY",
+     "class": "tonnage-checked"
+    }
+   ],
+   "bid": 1000.0,
+   "plan": 358,
+   "unit": "CY",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "the surface lines need about 358 cy of base (item 50 330 SF at 12\" + item 54 14000 SF at 8\") vs bid 1000 (ratio 2.79): ask what the extra base is for",
+   "evidence": []
+  },
+  {
+   "kind": "utility",
+   "what": "12\" DUCTILE IRON CLASS 350 PIPE",
+   "items": [
+    {
+     "item": "37",
+     "desc": "12\" DUCTILE IRON CLASS 350 PIPE",
+     "qty": 660.0,
+     "unit": "LF",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 660.0,
+   "plan": 1318.0,
+   "unit": "LF",
+   "status": "CHECK",
+   "severity": "MEDIUM",
+   "why": "plans 1318 LF from quantity tags on keyed note \"12\" Ductile Iron Class 350 Pipe\" (20 + 640 + 640 + 18) vs bid 660 LF (+658 LF); 640 LF is tagged more than once (the same run shown in two views?): counted once the total is 678 LF",
+   "evidence": [
+    "note 37 - 12\" Ductile Iron Class 350 Pipe",
+    "note 37 - 12\" Ductile Iron Class 350 Pipe",
+    "note 37 - 12\" Ductile Iron Class 350 Pipe",
+    "note 37 - 12\" Ductile Iron Class 350 Pipe"
+   ]
+  },
+  {
+   "kind": "structure",
+   "what": "CLEANOUT",
+   "items": [
+    {
+     "item": "46",
+     "desc": "ROAD RATED CLEANOUT",
+     "qty": 3.0,
+     "unit": "EA",
+     "class": "structure"
+    }
+   ],
+   "bid": 3.0,
+   "plan": 3.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 3.0 from keyed note \"Road Rated Cleanout\" vs bid 3",
+   "evidence": [
+    "note 46 - Road Rated Cleanout",
+    "note 46 - Road Rated Cleanout",
+    "note 46 - Road Rated Cleanout"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "3\" \"WARPED\" HMA",
+   "items": [
+    {
+     "item": "55",
+     "desc": "3\" \"WARPED\" HMA",
+     "qty": 1070.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 1070.0,
+   "plan": 1070.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1070 SF from quantity tags on keyed note \"3\" \"Warped\" HMA\" (180 SF + 190 SF + 160 SF + 260 SF + 280 SF) vs bid 1070 SF; measured from 5 shaded area(s): 1,072 SF",
+   "evidence": [
+    "note 55 - 3\" \"Warped\" HMA",
+    "note 55 - 3\" \"Warped\" HMA",
+    "note 55 - 3\" \"Warped\" HMA",
+    "note 55 - 3\" \"Warped\" HMA",
+    "note 55 - 3\" \"Warped\" HMA"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "4\" HMA/12\" UTBC",
+   "items": [
+    {
+     "item": "50",
+     "desc": "4\" HMA/12\" UTBC",
+     "qty": 330.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 330.0,
+   "plan": 330.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 330 SF from quantity tags on keyed note \"4\" HMA/12\" UTBC T-Patch\" (330 SF) vs bid 330 SF",
+   "evidence": [
+    "note 50 - 4\" HMA/12\" UTBC T-Patch"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "6\" CONCRETE SIDEWALK",
+   "items": [
+    {
+     "item": "52",
+     "desc": "6\" CONCRETE SIDEWALK",
+     "qty": 410.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 410.0,
+   "plan": 407.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 407 SF from quantity tags on keyed note \"6\" Concrete Sidewalk\" (12 SF + 46 SF + 18 SF + 208 SF + 123 SF) vs bid 410 SF",
+   "evidence": [
+    "note 52 - 6\" Concrete Sidewalk",
+    "note 52 - 6\" Concrete Sidewalk",
+    "note 52 - 6\" Concrete Sidewalk",
+    "note 52 - 6\" Concrete Sidewalk",
+    "note 52 - 6\" Concrete Sidewalk"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "DEMO CONCRETE FLATWORK",
+   "items": [
+    {
+     "item": "7",
+     "desc": "DEMO CONCRETE FLATWORK",
+     "qty": 70.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 70.0,
+   "plan": 70.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 70 SF from quantity tags on keyed note \"Demo Concrete Flatwork 12\" (70 SF) vs bid 70 SF",
+   "evidence": [
+    "note 7 - Demo Concrete Flatwork 12"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "REMOVE CONCRETE APRON",
+   "items": [
+    {
+     "item": "8",
+     "desc": "REMOVE CONCRETE APRON",
+     "qty": 760.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 760.0,
+   "plan": 760.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 760 SF from quantity tags on keyed note \"Remove Concrete Apron\" (174 SF + 148 SF + 186 SF + 143 SF + 109 SF) vs bid 760 SF",
+   "evidence": [
+    "note 8 - Remove Concrete Apron",
+    "note 8 - Remove Concrete Apron",
+    "note 8 - Remove Concrete Apron",
+    "note 8 - Remove Concrete Apron",
+    "note 8 - Remove Concrete Apron"
+   ]
+  },
+  {
+   "kind": "surface",
+   "what": "TOPSOIL TO GRADE",
+   "items": [
+    {
+     "item": "57",
+     "desc": "TOPSOIL TO GRADE",
+     "qty": 310.0,
+     "unit": "SF",
+     "class": "surface-checked"
+    }
+   ],
+   "bid": 310.0,
+   "plan": 299.0,
+   "unit": "SF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 299 SF from quantity tags on keyed note \"Topsoil to Grade\" (45 SF + 105 SF + 51 SF + 47 SF + 51 SF) vs bid 310 SF",
+   "evidence": [
+    "note 57 - Topsoil to Grade",
+    "note 57 - Topsoil to Grade",
+    "note 57 - Topsoil to Grade",
+    "note 57 - Topsoil to Grade",
+    "note 57 - Topsoil to Grade"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "10\" SDR 35",
+   "items": [
+    {
+     "item": "43",
+     "desc": "10\" SDR 35",
+     "qty": 381.0,
+     "unit": "LF",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 381.0,
+   "plan": 381.0,
+   "unit": "LF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 381 LF from quantity tags on keyed note \"10\" SDR 35\" (40 + 169 + 172) vs bid 381 LF (+0 LF)",
+   "evidence": [
+    "note 43 - 10\" SDR 35",
+    "note 43 - 10\" SDR 35",
+    "note 43 - 10\" SDR 35"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "12\" BUTTERFLY VALVE",
+   "items": [
+    {
+     "item": "20",
+     "desc": "12\" BUTTERFLY VALVE",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2.0 (2 from keyed note \"12\" Butterfly Valve\") vs bid 2",
+   "evidence": [
+    "note 20 - 12\" Butterfly Valve",
+    "note 20 - 12\" Butterfly Valve"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "12\" COUPLER",
+   "items": [
+    {
+     "item": "28",
+     "desc": "12\" COUPLER",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 1,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1 (1 from keyed note \"12\" Coupler\") vs bid 1",
+   "evidence": [
+    "note 28 - 12\" Coupler"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "4\" FIRELINE REINSTATEMENT",
+   "items": [
+    {
+     "item": "32",
+     "desc": "4\" FIRELINE REINSTATEMENT",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2.0 (2 from keyed note \"4\" Fireline Reinstatement\") vs bid 2",
+   "evidence": [
+    "note 32 - 4\" Fireline Reinstatement",
+    "note 32 - 4\" Fireline Reinstatement"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "5' SSMH",
+   "items": [
+    {
+     "item": "41",
+     "desc": "5' SSMH",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2 (2 from keyed note \"5' SSMH\") vs bid 2",
+   "evidence": [
+    "note 41 - 5' SSMH",
+    "note 41 - 5' SSMH"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "6\" FIRELINE REINSTATEMENT",
+   "items": [
+    {
+     "item": "33",
+     "desc": "6\" FIRELINE REINSTATEMENT",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 1.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1.0 (1 from keyed note \"6\" Fireline Reinstatement\") vs bid 1",
+   "evidence": [
+    "note 33 - 6\" Fireline Reinstatement"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "6\" GATE VALVE",
+   "items": [
+    {
+     "item": "22",
+     "desc": "6\" GATE VALVE",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2.0 (2 from keyed note \"6\" Gate Valve\") vs bid 2",
+   "evidence": [
+    "note 22 - 6\" Gate Valve",
+    "note 22 - 6\" Gate Valve"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "6\" SDR 35",
+   "items": [
+    {
+     "item": "45",
+     "desc": "6\" SDR 35",
+     "qty": 127.0,
+     "unit": "LF",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 127.0,
+   "plan": 127.0,
+   "unit": "LF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 127 LF from quantity tags on keyed note \"6\" SDR 35\" (32 + 30 + 35 + 30) vs bid 127 LF (+0 LF)",
+   "evidence": [
+    "note 45 - 6\" SDR 35",
+    "note 45 - 6\" SDR 35",
+    "note 45 - 6\" SDR 35",
+    "note 45 - 6\" SDR 35"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "8\" COUPLER",
+   "items": [
+    {
+     "item": "29",
+     "desc": "8\" COUPLER",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 1,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1 (1 from keyed note \"8\" Coupler\") vs bid 1",
+   "evidence": [
+    "note 29 - 8\" Coupler"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "8\" GATE VALVE",
+   "items": [
+    {
+     "item": "21",
+     "desc": "8\" GATE VALVE",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2.0 (2 from keyed note \"8\" Gate Valve\") vs bid 2",
+   "evidence": [
+    "note 21 - 8\" Gate Valve",
+    "note 21 - 8\" Gate Valve"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "8\"SDR 35",
+   "items": [
+    {
+     "item": "44",
+     "desc": "8\"SDR 35",
+     "qty": 100.0,
+     "unit": "LF",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 100.0,
+   "plan": 100.0,
+   "unit": "LF",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 100 LF from quantity tags on keyed note \"8\" SDR 35\" (40 + 30 + 30) vs bid 100 LF (+0 LF)",
+   "evidence": [
+    "note 44 - 8\" SDR 35",
+    "note 44 - 8\" SDR 35",
+    "note 44 - 8\" SDR 35"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "DEMO SSMH",
+   "items": [
+    {
+     "item": "11",
+     "desc": "DEMO SSMH",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 1,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1 (1 from keyed note \"Demo SSMH\") vs bid 1",
+   "evidence": [
+    "note 11 - Demo SSMH"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "RAISE & COLLAR SSMH",
+   "items": [
+    {
+     "item": "51",
+     "desc": "RAISE & COLLAR SSMH",
+     "qty": 1.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 1.0,
+   "plan": 1.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 1.0 (1 from keyed note \"Raise & Collar SSMH\") vs bid 1",
+   "evidence": [
+    "note 51 - Raise & Collar SSMH"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "RAISE SS CLEANOUT",
+   "items": [
+    {
+     "item": "56",
+     "desc": "RAISE SS CLEANOUT",
+     "qty": 3.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 3.0,
+   "plan": 3.0,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 3.0 (3 from keyed note \"Raise SS Cleanout\") vs bid 3",
+   "evidence": [
+    "note 56 - Raise SS Cleanout",
+    "note 56 - Raise SS Cleanout",
+    "note 56 - Raise SS Cleanout"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "RELOCATE WATER METER",
+   "items": [
+    {
+     "item": "6",
+     "desc": "RELOCATE WATER METER",
+     "qty": 10.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 10.0,
+   "plan": 10,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 10 (10 from keyed note \"Relocate Water Meter\") vs bid 10",
+   "evidence": [
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter",
+    "note 6 - Relocate Water Meter"
+   ]
+  },
+  {
+   "kind": "utility",
+   "what": "SALVAGE FIRE HYDRANT",
+   "items": [
+    {
+     "item": "5",
+     "desc": "SALVAGE FIRE HYDRANT",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "utility-checked"
+    }
+   ],
+   "bid": 2.0,
+   "plan": 2,
+   "unit": "EA",
+   "status": "MATCH",
+   "severity": "",
+   "why": "plans 2 (2 from keyed note \"Salvage Fire Hydrant\") vs bid 2",
+   "evidence": [
+    "note 5 - Salvage Fire Hydrant",
+    "note 5 - Salvage Fire Hydrant"
+   ]
+  },
+  {
+   "kind": "spec",
+   "what": "6 STRAND SMFO FIBER DISTRIBUTION UNIT (GATOR PATCH) - UP TO 250 FEET",
+   "items": [
+    {
+     "item": "108",
+     "desc": "6 STRAND SMFO FIBER DISTRIBUTION UNIT (GATOR PATCH) - UP TO 250 FEET",
+     "qty": 4.0,
+     "unit": "EA",
+     "class": "other"
+    }
+   ],
+   "bid": 4.0,
+   "plan": null,
+   "unit": "EA",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"UP TO 250 FEET\"), measured by EA: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "FIBER OPTIC LIGHT SOURCE/POWER METER TEST AND OTDR TRACE",
+   "items": [
+    {
+     "item": "112",
+     "desc": "FIBER OPTIC LIGHT SOURCE/POWER METER TEST AND OTDR TRACE",
+     "qty": 4.0,
+     "unit": "EA",
+     "class": "other"
+    }
+   ],
+   "bid": 4.0,
+   "plan": null,
+   "unit": "EA",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p49, \"FIBER OPTIC LIGHT SOURCE/POWER METER TEST AND OTDR TRACE\"), measured by EA: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "FUSION SPLICES",
+   "items": [
+    {
+     "item": "111",
+     "desc": "FUSION SPLICES",
+     "qty": 20.0,
+     "unit": "EA",
+     "class": "other"
+    }
+   ],
+   "bid": 20.0,
+   "plan": null,
+   "unit": "EA",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p49, \"FUSION SPLICES\"), measured by EA: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "INSTALL 14 AWG LOCATE WIRE",
+   "items": [
+    {
+     "item": "107",
+     "desc": "INSTALL 14 AWG LOCATE WIRE",
+     "qty": 3850.0,
+     "unit": "LF",
+     "class": "other"
+    }
+   ],
+   "bid": 3850.0,
+   "plan": null,
+   "unit": "LF",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"INSTALL 14 AWG LOCATE WIRE\"), measured by LF: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "INSTALL SINGLE MODE NON-ARMORED FIBER OPTIC CABLE - 12 STRAND COUNT",
+   "items": [
+    {
+     "item": "106",
+     "desc": "INSTALL SINGLE MODE NON-ARMORED FIBER OPTIC CABLE - 12 STRAND COUNT",
+     "qty": 3850.0,
+     "unit": "LF",
+     "class": "other"
+    }
+   ],
+   "bid": 3850.0,
+   "plan": null,
+   "unit": "LF",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"STRAND COUNT\"), measured by LF: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "INSTALL SPLICE ENCLOSURE AND TERMINATION (UP TO 48 SPLICE ENCLOSURE)",
+   "items": [
+    {
+     "item": "109",
+     "desc": "INSTALL SPLICE ENCLOSURE AND TERMINATION (UP TO 48 SPLICE ENCLOSURE)",
+     "qty": 4.0,
+     "unit": "EA",
+     "class": "other"
+    }
+   ],
+   "bid": 4.0,
+   "plan": null,
+   "unit": "EA",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"ENCLOSURE)\"), measured by EA: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "PROOF AND MANDREL EXISTING 3 INCH CONDUIT",
+   "items": [
+    {
+     "item": "104",
+     "desc": "PROOF AND MANDREL EXISTING 3 INCH CONDUIT",
+     "qty": 1450.0,
+     "unit": "LF",
+     "class": "other"
+    }
+   ],
+   "bid": 1450.0,
+   "plan": null,
+   "unit": "LF",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p47, \"PROOF & MANDREL EXISTING 3-INCH CONDUIT\"), measured by LF: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "R/R CONCRETE SIDEWALK",
+   "items": [
+    {
+     "item": "102",
+     "desc": "R/R CONCRETE SIDEWALK",
+     "qty": 20.0,
+     "unit": "SF",
+     "class": "other"
+    }
+   ],
+   "bid": 20.0,
+   "plan": null,
+   "unit": "SF",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p47, \"REMOVE & REPLACE CONCRETE SIDEWALK\"), measured by SF: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "R/R HMA",
+   "items": [
+    {
+     "item": "103",
+     "desc": "R/R HMA",
+     "qty": 20.0,
+     "unit": "SF",
+     "class": "other"
+    }
+   ],
+   "bid": 20.0,
+   "plan": null,
+   "unit": "SF",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p47, \"REMOVE & REPLACE HOT MIX ASPHALT\"), measured by SF: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "RA SEWER MAIN AND LATERALS (PRE & POST CONSTRUC",
+   "items": [
+    {
+     "item": "47",
+     "desc": "RA SEWER MAIN AND LATERALS (PRE & POST CONSTRUC",
+     "qty": 1.0,
+     "unit": "LS",
+     "class": "other"
+    }
+   ],
+   "bid": 1.0,
+   "plan": null,
+   "unit": "LS",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p44, \"00 41 10\"), measured by LS: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "RE-ENTER EXISTING SPLICE CASE",
+   "items": [
+    {
+     "item": "110",
+     "desc": "RE-ENTER EXISTING SPLICE CASE",
+     "qty": 2.0,
+     "unit": "EA",
+     "class": "other"
+    }
+   ],
+   "bid": 2.0,
+   "plan": null,
+   "unit": "EA",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"RE-ENTER EXISTING SPLICE CASE\"), measured by EA: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "REMOVE EXISTING MULTIMODE FIBER-OPTIC CABLE",
+   "items": [
+    {
+     "item": "105",
+     "desc": "REMOVE EXISTING MULTIMODE FIBER-OPTIC CABLE",
+     "qty": 1.0,
+     "unit": "LS",
+     "class": "removal"
+    }
+   ],
+   "bid": 1.0,
+   "plan": null,
+   "unit": "LS",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p48, \"REMOVE EXISTING MULTIMODE FIBER OPTIC CABLE\"), measured by LS: the quantity is not checked against the drawings",
+   "evidence": []
+  },
+  {
+   "kind": "spec",
+   "what": "ROADWAY EXCAVATION",
+   "items": [
+    {
+     "item": "2a",
+     "desc": "ROADWAY EXCAVATION",
+     "qty": 400.0,
+     "unit": "CY",
+     "class": "other"
+    }
+   ],
+   "bid": 400.0,
+   "plan": null,
+   "unit": "CY",
+   "status": "SPEC OK",
+   "severity": "",
+   "why": "pay item defined in the spec (p33, \"ROADWAY EXCAVATION\"), measured by CY: the quantity is not checked against the drawings",
+   "evidence": []
+  }
+ ]
+}

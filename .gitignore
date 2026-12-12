@@ -1,0 +1,13 @@
+# drawing sets, contracts and outputs are never committed (public, but large; download links in test-drawings/*.md)
+test-drawings/**/*.pdf
+test-drawings/**/*.xlsx
+out/
+scratch/
+profiles/*.json
+!profiles/example.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+CODEX_REVIEW.md
+CODEX_FINDINGS.md
