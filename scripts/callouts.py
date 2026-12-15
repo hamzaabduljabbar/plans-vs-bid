@@ -338,7 +338,7 @@ def merge_pipes(labels):
         cls = classes.pop() if len(classes) == 1 else None
         out.append(dict(len=L, dia=dia, slope=slope, cls=cls, mat=ps[0]['mat'], copies=len(ps), pid=ps[0].get('pid'),
                         existing=ex, raw=ps[0].get('raw'),
-                        mats={p['mat'].strip().upper() for p in ps if p.get('mat')},
+                        mats=sorted({p['mat'].strip().upper() for p in ps if p.get('mat')}),
                         conf='HIGH' if len(ps) >= 2 else 'MEDIUM',
                         where=[(p['page'], p['bbox']) for p in ps],
                         anchors=[(p['page'], p['anchor']) for p in ps if p.get('anchor')]))
